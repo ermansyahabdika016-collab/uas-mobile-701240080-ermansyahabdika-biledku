@@ -51,7 +51,7 @@ class _BiledKuAppState extends State<BiledKuApp> {
           const KatalogScreen(),
           Positioned(
             right: 16,
-            top: 48,
+            bottom: 100,
             child: FloatingActionButton.small(
               onPressed: () {
                 setState(() => isDarkMode = !isDarkMode);
